@@ -1,7 +1,9 @@
 > **Fictional case study.** All names, figures and transactions are invented for educational purposes.
+
 # Company Profile
 
 ## 1. Business Overview
+
 | Item | Detail |
 |---|---|
 | Company name | Mirdain Robotics Systems Ltd (fictional) |
@@ -13,6 +15,7 @@
 **Mirdain Robotics Systems Ltd** is a UK automation integrator that designs, supplies and installs robotic production cells, combining industrial robots, machine vision and AI-driven quality inspection to help manufacturers increase output, consistency and safety. Beyond installation, it supports customers throughout the life of their equipment through service and maintenance contracts, spare parts supply, and AI-enabled predictive maintenance and remote monitoring.
 
 ## 2. Company Size
+
 ### Key metrics
 
 | Metric | Mirdain Robotics Systems Ltd (fictional) |
@@ -20,7 +23,7 @@
 | Latest historical year | FY2025 (year ended 31 December 2025) |
 | Revenue | £9.0m |
 | Gross profit / margin | £2.4m / 27.0% |
-| EBITDA / margin | £0.7m / 8.0% |
+| EBITDA / margin | £0.7m (£720k) / 8.0% |
 | Total employees | 32 |
 | Site | One office and engineering lab in Coventry; no workshop (assembly is outsourced) |
 | Ownership | Privately owned Ltd |
@@ -41,12 +44,15 @@
 |---|---|---|
 | Assembly and installation | Subcontractors | COGS: subcontractor costs |
 | Service and maintenance | Subcontracted field service partners | COGS: subcontractor costs |
-| Sales | Outside agents, paid commission (assume about 2.5% of revenue) | OPEX: commissions |
+| Sales | Outside agents, paid commission (about 2.2% of revenue) | OPEX: commissions |
 | IT | Managed IT provider | OPEX: IT services |
 
-*Sizing is calibrated to publicly available benchmarks for UK and international automation integrators. All figures for Mirdain are fictional.*
+*Sizing is calibrated to publicly available benchmarks for UK and international automation integrators (aggregator sites, trade-show interviews and one Singapore-listed peer). These are indicative only, and all figures for Mirdain are fictional.*
 
 ## 3. Operating Model
+
+Revenue streams are defined in detail in [02_Business_Model_and_Revenue_Streams.md](02_Business_Model_and_Revenue_Streams.md). This section gives the summary.
+
 ### Revenue streams
 
 | Stream | Description | Indicative share of FY2025 revenue |
@@ -67,7 +73,7 @@
 ### Supply chain and FX exposure
 
 - Robots, controllers, vision systems and key components are bought from European and Asian OEMs (for example, German, Swiss and Japanese manufacturers), plus UK distributors for standard electrical and mechanical items.
-- Purchases are often priced in **EUR** and **JPY**, while customers are invoiced in **GBP**. A weaker pound raises costs between quotation and purchase. Mirdain manages this through quotation validity periods, contingency in pricing and, where appropriate, forward contracts. This is tested in the Project 3 sensitivities.
+- Purchases are often priced in **EUR, CHF and JPY**, while customers are invoiced in **GBP**. A weaker pound raises costs between quotation and purchase. Mirdain manages this through quotation validity periods, contingency in pricing and, where appropriate, forward contracts. The planning model estimates that 65% of equipment purchases are in these currencies and that 40% of that exposure is protected. FX is tested in the Project 1 sensitivities and in Project 3.
 - Project managers also handle procurement and supply chain, which keeps the team small but makes them a key capacity constraint.
 - Equipment is bought against customer orders, so inventory is limited, but supplier payments often fall due before customer milestone receipts. This is a working-capital pressure point.
 
@@ -77,8 +83,9 @@
 - **Outsourced:** assembly and installation are carried out by subcontractors, and service work is delivered through field-service partners. This keeps fixed costs low and lets capacity flex with order volumes.
 - **Sales** is handled by outside agents on commission, led by the Commercial Director.
 - **Trade-off:** the outsourced model reduces headcount and fixed costs but creates reliance on subcontractor quality, availability and pricing, which is a recurring theme in the margin and risk analysis.
-  
+
 ## 4. Customers
+
 ### Customer segments
 
 | Segment | Share of FY2025 revenue | Typical project size | Typical payment terms | Notes |
@@ -113,7 +120,9 @@
 - **Sector cyclicality:** automotive, the largest segment, is sensitive to investment cycles and slow to pay (60 days plus retentions), which stretches working capital.
 - **Lumpy revenue:** a small number of large projects means revenue and margin vary from year to year, so bid discipline matters.
 - **Cash timing:** deposits and milestones help cash, but supplier payments for equipment often fall due before the delivery milestone is received.
+
 ## 5. Project Lifecycle
+
 A typical Mirdain project runs **6-12 months from contract award to handover**, followed by a warranty period and, ideally, a service contract. Stages overlap, so the durations below are indicative.
 
 ```mermaid
@@ -132,7 +141,7 @@ flowchart LR
 | # | Stage | What happens | Who does it | Finance consideration |
 |---|---|---|---|---|
 | 1 | Enquiry and qualification | Customer enquiry arrives via agents or direct contact; scope, budget, timeline and risks are screened | Commercial Director, agents, lead engineer | **Bid/no-bid decision** (Project 3): margin, capacity, payment terms and customer risk. Bid costs are a real overhead, so low-probability bids waste engineering time |
-| 2 | Quotation and pricing | Solution is designed at concept level; cost build-up and fixed price prepared | Engineers, project manager, finance | **Cost build-up, target margin, contingency** and FX allowance (EUR/JPY). Set quotation validity and minimum acceptable price. Underpricing here causes most later margin leakage |
+| 2 | Quotation and pricing | Solution is designed at concept level; cost build-up and fixed price prepared | Engineers, project manager, finance | **Cost build-up, target margin, contingency** and FX allowance (EUR/CHF/JPY). Set quotation validity and minimum acceptable price. Underpricing here causes most later margin leakage |
 | 3 | Contract award and deposit | Contract signed; deposit invoiced; project set up in the system | Commercial Director, project manager, finance | **Customer deposit** (about 30%) improves cash. Order enters **backlog**. Contract terms (payment milestones, retention, delay penalties) are checked |
 | 4 | Engineering and design | Detailed mechanical, electrical, software and vision/AI design; design approval by customer | Engineers, project manager | **Engineering hours and utilisation.** Hours are direct costs (COGS). Scope changes and rework are the main overrun risk. First milestone after deposit (about 20%) is billed on design approval |
 | 5 | Procurement and build | Robots and components ordered from OEMs; subcontractor assembles the cell | Project manager (procurement), subcontractors | **Equipment, subcontractor costs and supplier payments** often fall due before customer receipts. **FX exposure** until purchases are hedged or paid. Inventory is held only against orders |
@@ -158,12 +167,13 @@ flowchart LR
 - Supplier payments for equipment usually start before the delivery milestone, so peak funding need occurs between stages 5 and 6.
 
 ## 6. Finance Context
+
 Mirdain's business model creates specific financial pressures. This section summarises what finance has to manage and where each topic is analysed in the portfolio.
 
 - **Milestone billing versus cost timing.** Revenue is recognised as work progresses, but cash arrives on billing milestones (30% deposit, 20% design approval, 30% delivery, 15% acceptance, 5% retention). Supplier payments for robots and components usually fall due before the delivery milestone, so peak funding need sits between procurement and installation. *Analysed in Project 1 (working capital and cash flow) and Project 5 (cash commentary).*
 - **Customer deposits and backlog.** The 30% deposit on order improves cash and creates a backlog of contracted work that gives forward visibility. Finance must track backlog, treat variations and cancellations consistently, and avoid treating deposits as profit. *Analysed in Project 1 and Project 4 (backlog KPI).*
 - **Working capital tied up in equipment and retentions.** Automotive customers pay on 60-day terms and hold 5% retention to the end of the 12-month warranty, while equipment is bought against orders. Receivables, contract assets and supplier payments must be forecast project by project. *Analysed in Project 1 (DSO, DPO, DIO) and Project 4 (DSO).*
 - **Engineering capacity and utilisation.** The 20 engineers are the main direct cost and the main capacity constraint. Low utilisation erodes gross margin, while overloading causes delays and rework. Finance and project managers must align bids and the order book with available engineering hours. *Analysed in Project 1 (payroll and utilisation) and Project 2 (engineering hours and overruns).*
-- **FX on imported components.** Robots and key components are bought in EUR and JPY, but contracts are priced in GBP. A weaker pound between quotation and purchase reduces margin on fixed-price contracts, so quotation validity, contingency and hedging decisions matter. *Analysed in Project 3 (FX sensitivity).*
+- **FX on imported components.** Robots and key components are bought in EUR, CHF and JPY, but contracts are priced in GBP. A weaker pound between quotation and purchase reduces margin on fixed-price contracts, so quotation validity, contingency and hedging decisions matter. *Analysed in Project 1 (FX sensitivity) and Project 3 (pricing).*
 - **Cost overruns and margin leakage.** Fixed-price contracts leave Mirdain exposed to scope changes, subcontractor cost rises, installation delays and rework. Finance must maintain cost-to-complete and estimate-at-completion forecasts and flag deteriorating projects early. *Analysed in Project 2 (variance and root-cause analysis) and Project 5 (risks and recommendations).*
 - **Subcontractor dependence.** Because assembly, installation and service are outsourced, margin depends on subcontractor rates, quality and availability, and cash timing depends on their payment terms. *Analysed in Projects 1, 2 and 3.*
