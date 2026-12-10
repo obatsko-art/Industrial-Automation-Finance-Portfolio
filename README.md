@@ -30,7 +30,7 @@ A three-statement, five-year model with Base, Upside and Downside scenarios, ten
 
 ## Tools and skills
 
-Excel (driver-based modelling, named ranges, scenario switching, model checks) · three-statement forecasting · working capital and debt · scenario and sensitivity analysis · project costing · pricing analysis · GitHub documentation
+Excel (driver-based modelling, named ranges, scenario switching, model checks) · Power BI · three-statement forecasting · working capital and debt · scenario and sensitivity analysis · project costing · pricing analysis · GitHub documentation
 
 ## About
 
