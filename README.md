@@ -1,58 +1,37 @@
+> **Fictional case study.** All names, figures and transactions are invented for educational purposes.
+
 # Industrial Automation & Robotics Finance Portfolio
 
-## Professional Portfolio
+A five-project finance portfolio built around **Mirdain Robotics Systems Ltd**, a fictional UK industrial automation integrator (Coventry, founded 2009, £9.0m revenue, 32 employees). It shows the work of a finance analyst in an engineering-led business: planning, project profitability, pricing, reporting and risk.
 
-A collection of financial planning, commercial finance and business performance projects focused on the industrial automation and robotics sector.
+## The company in brief
 
-The portfolio demonstrates financial modelling, strategic planning, project profitability analysis, commercial decision support and executive reporting.
+Mirdain designs, supplies and installs robotic production cells, then supports them through service, spare parts and predictive maintenance. About 60% of revenue is lumpy fixed-price project work, and about 40% is shorter-cycle or recurring. Assembly, installation and field service are outsourced, so margin depends on subcontractor rates and on EUR/JPY component costs.
 
-## Target Roles
+## Projects
 
-- FP&A Manager
-- Commercial Finance Manager
+| # | Project | Business question | Status |
+|---|---|---|---|
+| 1 | [Integrated Financial Planning](01_Integrated_Financial_Planning/) | Can management understand the five-year outlook, funding needs and key sensitivities? | Complete (v1.0) |
+| 2 | [Project Profitability](02_Project_Profitability/) | Where do project costs overrun, and why? | In progress |
+| 3 | [Commercial Pricing](03_Commercial_Pricing/) | How should bids be priced and discounted, and what does FX do to margin? | In progress |
+| 4 | [Power BI Dashboard](04_PowerBI_Dashboard/) | Which KPIs should management track? | In progress |
+| 5 | [CFO Reporting](05_CFO_Reporting/) | What are the key risks, and what should management do? | In progress |
 
-## Industry Focus
+## Featured: Project 1
 
-- Industrial Automation
-- Robotics
-- Manufacturing Technology
-- Engineering & Systems Integration
+A three-statement, five-year model with Base, Upside and Downside scenarios, ten levers and 39 automated checks.
 
-## Core Competencies
+- Revenue grows from £9.0m to £12.6m by FY2030, with EBITDA margin rising from 8.0% to 10.0%.
+- Even in the Downside, the revolving facility peaks at only £285k of a £1.0m limit. The constraint is profit, not funding.
+- A weaker pound and project execution slippage are the biggest risks, each costing roughly £0.7m of five-year EBITDA.
 
-- Financial Planning & Analysis
-- Budgeting and Rolling Forecasting
-- Integrated Financial Modelling
-- Project Profitability Analysis
-- Commercial Pricing and Bid Evaluation
-- Management Reporting
-- Power BI and Financial Analytics
-- Business Partnering
+[Read the project README](01_Integrated_Financial_Planning/README.md) · [CFO Summary (PDF)](01_Integrated_Financial_Planning/Reports/CFO_Summary.pdf)
 
-## Portfolio Projects
+## Tools and skills
 
-| Project | Description |
-|---|---|
-| 01. Integrated Financial Planning | 5-year financial model, budget and forecast |
-| 02. Project Profitability | Project margins, cost control and financial performance |
-| 03. Commercial Pricing | Pricing strategy and bid evaluation |
-| 04. Power BI Dashboard | Financial and operational performance dashboard |
-| 05. CFO Reporting | Executive reporting and management recommendations |
+Excel (driver-based modelling, named ranges, scenario switching, model checks) · three-statement forecasting · working capital and debt · scenario and sensitivity analysis · project costing · pricing analysis · GitHub documentation
 
-## Tools
+## About
 
-- Microsoft Excel – Advanced
-- Power BI
-- Power Query
-- DAX
-- SAP / Oracle (relevant financial systems experience)
-
-## Case Study Disclaimer
-
-All company names, financial information, transactions and project data included in this portfolio are fictional and created for educational and demonstration purposes.
-
-No confidential employer information is included.
-
----
-
-**Portfolio focus:** Turning financial data into commercial insight and better business decisions.
+Built as a hands-on portfolio to demonstrate FP&A and commercial finance skills for industrial and engineering businesses. All data is invented; benchmarks from public sources wer
