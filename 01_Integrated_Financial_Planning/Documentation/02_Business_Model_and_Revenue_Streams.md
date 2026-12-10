@@ -2,13 +2,13 @@
 
 # Business Model and Revenue-Stream Definitions
 
-**Industrial Automation & Robotics Finance Portfolio | Week 1, Day 4**
+**Industrial Automation & Robotics Finance Portfolio**
 
-*Aligned to the Day 3 company profile for Mirdain Robotics Systems Ltd (fictional): £9.0m FY2025 revenue, 27.0% gross margin, about £0.7m EBITDA, 32 employees. Stream margins and cost splits are Day 4 allocations that reconcile to those Day 3 totals, and will be locked in the Day 6 assumptions register.*
+*Aligned to the company profile for Mirdain Robotics Systems Ltd (fictional): £9.0m FY2025 revenue, 27.0% gross margin, about £0.7m EBITDA, 32 employees. Stream margins and cost splits are allocations that reconcile to those totals. They are recorded in the Assumptions Register.*
 
 ## 1. Purpose
 
-This document defines how Mirdain Robotics Systems Ltd (fictional) makes money. It sets out the four revenue streams, how each is priced, recognised and forecast, and how they connect. Every figure ties back to the Day 3 profile. It is the reference for the Day 5 historical dataset, the Day 9 revenue build, the Day 10 COGS model and the Day 29 Power BI revenue measures. Each stream is defined so that no transaction is counted twice.
+This document defines how Mirdain Robotics Systems Ltd (fictional) makes money. It sets out the four revenue streams, how each is priced, recognised and forecast, and how they connect. Every figure ties back to the company profile. It is the reference for the historical dataset, the revenue build, the COGS model and the Power BI revenue measures. Each stream is defined so that no transaction is counted twice.
 
 ## 2. Business model in one paragraph
 
@@ -42,7 +42,7 @@ Mirdain is a Coventry-based automation integrator (founded 2009, privately owned
 - **Main costs (£m):** Engineering labour 0.45, subcontracted programming and specialist support 0.44.
 - **Key risks:** Competes with Projects for the same 20 engineers, underpriced fixed-fee scopes, and low utilisation.
 - **Cash profile:** Short billing cycles and low working-capital need.
-- **Model forecast driver:** Billable engineering days × utilisation × day rate (Day 11), plus the rate at which studies convert into projects.
+- **Model forecast driver:** Billable engineering days × utilisation × day rate, plus the rate at which studies convert into projects.
 
 ### 3.3 Service & Maintenance
 
@@ -81,9 +81,9 @@ Mirdain is a Coventry-based automation integrator (founded 2009, privately owned
 | Spare Parts | 0.90 | 10% | 33% | 0.30 | Installed base × spend rate |
 | **Total** | **9.00** | **100%** | **27.0%** | **2.43** | |
 
-The four margins add up to £2.43m of gross profit, 27.0% of £9.0m, which matches the Day 3 profile (about £2.4m, 27.0%). Projects carry the lowest margin because most of their revenue is pass-through equipment, so a shift toward service and engineering lifts the blended margin. Service and spares earn a resale margin, consistent with Day 3's note that partner-delivered work is thinner than a labour margin.
+The four margins add up to £2.43m of gross profit, 27.0% of £9.0m, which matches the company profile (about £2.4m, 27.0%). Projects carry the lowest margin because most of their revenue is pass-through equipment, so a shift toward service and engineering lifts the blended margin. Service and spares earn a resale margin, which is thinner than a margin on self-delivered labour.
 
-### Cost reconciliation to Day 3 (£m)
+### Cost reconciliation (£m)
 
 | Stream | Equipment & components | Subcontracted | Engineering labour | Other | Total COGS |
 | --- | --- | --- | --- | --- | --- |
@@ -92,13 +92,13 @@ The four margins add up to £2.43m of gross profit, 27.0% of £9.0m, which match
 | Service & Maintenance | 0.10 | 0.50 | 0.30 | 0.02 | 0.92 |
 | Spare Parts | 0.56 | 0.00 | 0.00 | 0.04 | 0.60 |
 | **Total** | **3.78** | **1.50** | **1.20** | **0.09** | **6.57** |
-| Day 3 cost check | about 3.8 | about 1.5 | about 1.2 | about 0.1 | about 6.6 |
+| Company profile cost check | about 3.8 | about 1.5 | about 1.2 | about 0.1 | about 6.6 |
 
-The split is illustrative and differs from Day 3 only by rounding (£0.03m or less per line). Engineering labour of £1.20m is about 19 engineers at £62k, close to the 20 in Day 3. Refine it on Day 10.
+The split is illustrative and differs from the company profile only by rounding. Engineering labour of £1.20m is about 19 engineers at £62k, close to the 20 in the profile.
 
-### Cross-check against the Day 3 profile
+### Cross-check against the company profile
 
-| Item | Day 3 profile | This document | Match |
+| Item | Company profile | This document | Match |
 | --- | --- | --- | --- |
 | Revenue | £9.0m | £9.0m (5.4 + 1.35 + 1.35 + 0.9) | Yes |
 | Stream mix | 60 / 15 / 15 / 10% | 60 / 15 / 15 / 10% | Yes |
@@ -114,12 +114,12 @@ The split is illustrative and differs from Day 3 only by rounding (£0.03m or le
 ## 5. How the streams connect
 
 1. **Projects create the installed base.** About 70% of service and spares revenue comes from past project customers, and a service agreement is offered when the 12-month warranty ends.
-2. **Engineering capacity is shared.** The 20 engineers are the main direct cost and capacity constraint across Projects, Engineering & Integration and Service. Day 11 should model total engineering hours, not each stream alone.
+2. **Engineering capacity is shared.** The 20 engineers are the main direct cost and capacity constraint across Projects, Engineering & Integration and Service, so capacity is tested against total engineering hours, not each stream alone.
 3. **Project managers are a second constraint.** The six project managers run delivery, procurement and subcontractor coordination for all project-led work.
-4. **Aftermarket steadies the cycle.** About 40% of revenue is shorter-cycle or recurring. The downside scenario should test what happens to overhead cover if project wins slow.
-5. **Cash timing differs by stream.** Projects use milestone billing and retentions, Service is billed in advance or quarterly, and Spares depend on supplier payment terms. This feeds the Day 12 working-capital schedules.
+4. **Aftermarket steadies the cycle.** About 40% of revenue is shorter-cycle or recurring. The Downside scenario tests what happens to overhead cover if project wins slow.
+5. **Cash timing differs by stream.** Projects use milestone billing and retentions, Service is billed in advance or quarterly, and Spares depend on supplier payment terms. This feeds the working-capital schedules.
 
-## 6. Definitions to keep consistent across all five projects
+## 6. Definitions used across all five projects
 
 - **Currency and units:** GBP throughout, £m in the company profile and £000 in the models.
 - **Revenue** is recognised as set out in section 3. **Order intake** is the value of signed orders in the period, and **backlog** is order intake not yet recognised as revenue.
@@ -128,25 +128,24 @@ The split is illustrative and differs from Day 3 only by rounding (£0.03m or le
 - **Utilisation** is billable hours divided by available hours for the 20 engineers.
 - **Gross margin** is reported per stream and as the blended 27.0% total.
 
-## 7. Assumptions to confirm on Day 6
+## 7. Key assumptions behind the streams
 
-- Stream margins (23%, 34%, 32%, 33%) and the cost split in section 4. The Day 5 FY2025 history must reproduce £2.43m gross profit.
-- Service contract value as a percentage of installed base value, attach rate and annual churn.
-- Spares spend rate as a percentage of installed base value per year.
-- Engineer utilisation target and average day rate.
-- Share of purchases in EUR and JPY, which Day 3 does not state.
-- Installed base life and the contract value of past projects.
+The stream margins and cost split in section 4 are fixed so that FY2025 reproduces £2.43m of gross profit. The following assumptions drive the forecast. Where the case gives no source, the value is an estimate chosen so that FY2025 reconciles, and it is marked as such in the Assumptions Register.
+
+| Area | Assumption | Value |
+| --- | --- | --- |
+| Service | Attach rate (share of prior-year projects that take a paid contract after warranty) | 50% |
+| Service | Annual contract churn | 8% of opening contracts |
+| Service | Average annual contract value | £30k, growing about 3% a year |
+| Spares | Installed base value at FY2025 year-end | £40m, written off over a 10-year life |
+| Spares | Annual spend rate | 2.25% of installed base value |
+| Engineering | Utilisation (billable hours ÷ available hours) | 78% |
+| Engineering | Chargeable day rate | £650 a day |
+| FX | Share of equipment purchases priced in EUR, CHF or JPY | 65% (estimate) |
+| FX | Share of that exposure protected by forwards, quote validity or price clauses | 40% (estimate) |
+
+The company profile does not state the currency split of purchases, so the 65% and 40% figures are estimates. They matter because a weaker pound raises equipment costs on fixed-price projects, and they drive the FX sensitivity in the planning model.
 
 ## 8. Limitations
 
-Stream boundaries are simplified. Real integrators often bundle service and parts into project prices, and sharing engineering cost between streams involves judgement. The stream margins here are an allocation chosen to reconcile to the Day 3 totals, not observed data. Day 3 benchmarks come from aggregator sites and a Singapore-listed peer, so treat them as indicative. All numbers are fictional.
-
-## 9. Day 4 deliverable checklist
-
-- Four revenue streams defined with customers, pricing, recognition, margin and risks
-- Boundaries between streams stated to avoid double counting
-- Forecast driver identified for each stream
-- Reconciled to Day 3: £9.0m revenue, 60 / 15 / 15 / 10% mix, 27.0% gross margin, 12 projects at about £450k, milestones, 12-month warranty
-- Interdependencies documented
-- Assumptions to validate on Day 6 listed
-- Fictional case study label included
+Stream boundaries are simplified. Real integrators often bundle service and parts into project prices, and sharing engineering cost between streams involves judgement. The stream margins here are an allocation chosen to reconcile to the company profile totals, not observed data. Benchmarks in the company profile come from aggregator sites and a Singapore-listed peer, so treat them as indicative. All numbers are fictional.
