@@ -60,9 +60,9 @@ Blue text is an input, black is a calculation and green is a link to another she
 
 | Folder / file | What it is |
 |---|---|
-| `Model/Mirdain_Planning_Model_v1_0.xlsx` | The integrated planning model |
-| `Reports/CFO_Summary.pdf` | Two-page results summary for management |
-| `Reports/Model_Methodology.pdf` | Architecture, method by sheet, controls, limitations, maintenance |
+| `Excel/Mirdain_Planning_Model_v1_0.xlsx` | The integrated planning model |
+| `CFO_Reporting/CFO_Summary.pdf` | Two-page results summary for management |
+| `Documentation/Model_Methodology.pdf` | Architecture, method by sheet, controls, limitations, maintenance |
 | `Assumptions/Mirdain_Historical_Dataset_FY2023_FY2025.xlsx` | Fictional history: P&L, headcount, CAPEX, working capital, debt, cash, KPIs |
 | `Assumptions/Assumptions_Register.xlsx` | Forecast assumptions with basis and source |
 | `Assumptions/Data_Dictionary.xlsx` | Definition, unit and source for every data line |
