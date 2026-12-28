@@ -60,7 +60,7 @@ Blue text is an input, black is a calculation and green is a link to another she
 
 | Folder / file | What it is |
 |---|---|
-| `Excel/01_02_Mirdain_Planning_Model_v1_0.xlsx` | The integrated planning model |
+| `/01_02_Mirdain_Planning_Model_v1_0.xlsx` | The integrated planning model |
 | `CFO_Reporting/CFO_Summary.pdf` | Two-page results summary for management |
 | `Documentation/Model_Methodology.pdf` | Architecture, method by sheet, controls, limitations, maintenance |
 | `Assumptions/Mirdain_Historical_Dataset_FY2023_FY2025.xlsx` | Fictional history: P&L, headcount, CAPEX, working capital, debt, cash, KPIs |
@@ -68,7 +68,7 @@ Blue text is an input, black is a calculation and green is a link to another she
 | `Assumptions/Data_Dictionary.xlsx` | Definition, unit and source for every data line |
 | `Documentation/01_Company_Profile.md` | Company identity, size, customers, project lifecycle |
 | `Documentation/02_Business_Model_and_Revenue_Streams.md` | Revenue-stream definitions reconciled to the profile |
-| `Documentation/Project1_Source_Pack_README.md` | Source pack index and data conventions |
+| `Documentation/README.md` | Source pack index and data conventions |
 | `Images/` | Screenshots used in this README |
 
 ## Limitations
