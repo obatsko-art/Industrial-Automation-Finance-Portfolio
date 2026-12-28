@@ -6,7 +6,7 @@
 
 **Status:** in progress. Margin and variance analysis are complete. Overrun root causes, the portfolio ranking and the executive summary are still to come.
 
-## Key findings (as at 29 November 2026)
+## Key findings
 
 - **No project makes a loss, but all 12 completed projects overran their cost budget.** Together they cost £4,160k against a £3,985k budget, 4.4% over. Gross margin fell from 26.2% to 23.0%, or £175k of profit.
 - **Three projects account for more than half of that overrun.** Halden (P-001), Wolverton (P-004) and Tamsworth (P-005) each exceeded the 5% cost tolerance and together added £95k.
