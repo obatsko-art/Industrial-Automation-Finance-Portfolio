@@ -49,7 +49,7 @@ Can management understand the five-year financial outlook, funding needs and key
 
 ## How to use it
 
-1. Open `Model/Mirdain_Planning_Model_v1_0.xlsx` (set Excel calculation to automatic).
+1. Open `01_Integrated_Financial_Planning/01_02_Mirdain_Planning_Model_v1_0.xlsx` (set Excel calculation to automatic).
 2. Go to `Control_Panel` and set cell **C6** to **1** (Base), **2** (Upside) or **3** (Downside).
 3. Every sheet and the live CFO summary update. Check the `Checks` sheet reads OK.
 4. Set C6 back to 1 before saving.
@@ -60,7 +60,7 @@ Blue text is an input, black is a calculation and green is a link to another she
 
 | Folder / file | What it is |
 |---|---|
-| `Excel/Mirdain_Planning_Model_v1_0.xlsx` | The integrated planning model |
+| `Excel/01_02_Mirdain_Planning_Model_v1_0.xlsx` | The integrated planning model |
 | `CFO_Reporting/CFO_Summary.pdf` | Two-page results summary for management |
 | `Documentation/Model_Methodology.pdf` | Architecture, method by sheet, controls, limitations, maintenance |
 | `Assumptions/Mirdain_Historical_Dataset_FY2023_FY2025.xlsx` | Fictional history: P&L, headcount, CAPEX, working capital, debt, cash, KPIs |
