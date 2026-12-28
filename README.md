@@ -26,7 +26,7 @@ A three-statement, five-year model with Base, Upside and Downside scenarios, ten
 - Even in the Downside, the revolving facility peaks at only £285k of a £1.0m limit. The constraint is profit, not funding.
 - A weaker pound and project execution slippage are the biggest risks, each costing roughly £0.7m of five-year EBITDA.
 
-[Read the project README](01_Integrated_Financial_Planning/README.md) · [CFO Summary (PDF)](01_Integrated_Financial_Planning/Reports/CFO_Summary.pdf)
+[Read the project README](01_Integrated_Financial_Planning/01_01_README.md) · [CFO Summary (PDF)](01_Integrated_Financial_Planning/CFO_Reporting/CFO_Summary.pdf)
 
 ## Tools and skills
 
@@ -34,4 +34,4 @@ Excel (driver-based modelling, named ranges, scenario switching, model checks) �
 
 ## About
 
-Built as a hands-on portfolio to demonstrate FP&A and commercial finance skills for industrial and engineering businesses. All data is invented; benchmarks from public sources wer
+Built as a hands-on portfolio to demonstrate FP&A and commercial finance skills for industrial and engineering businesses. All data is invented; benchmarks from public sources were used only to judge plausibility.
