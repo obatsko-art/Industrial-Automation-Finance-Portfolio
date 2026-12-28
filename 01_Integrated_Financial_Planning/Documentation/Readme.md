@@ -14,13 +14,13 @@ This pack holds the source data and documentation behind Project 1, the Integrat
 
 | File | Location | What it is |
 | --- | --- | --- |
-| `Mirdain_Historical_Dataset_FY2023_FY2025.xlsx` | `Assumptions/` | Fictional P&L, headcount, CAPEX, working capital, debt, cash and KPIs, FY2023 to FY2025 |
-| `Assumptions_Register.xlsx` | `Assumptions/` | Forward assumptions (growth, margins, DSO/DPO/DIO, utilisation, timing), scenario levers and calibration |
-| `Data_Dictionary.xlsx` | `Assumptions/` | Definition, unit, type and source for every data line; conventions; sources; limitations; upload manifest |
+| `2. Mirdain_Historical_Dataset_FY2023_FY2025.xlsx` | `Assumptions/` | Fictional P&L, headcount, CAPEX, working capital, debt, cash and KPIs, FY2023 to FY2025 |
+| `3. Assumptions_Register.xlsx` | `Assumptions/` | Forward assumptions (growth, margins, DSO/DPO/DIO, utilisation, timing), scenario levers and calibration |
+| `4. Data_Dictionary.xlsx` | `Assumptions/` | Definition, unit, type and source for every data line; conventions; sources; limitations; upload manifest |
 | `01_Company_Profile.md` | `Documentation/` | Company identity, size, customers, project lifecycle |
 | `02_Business_Model_and_Revenue_Streams.md` | `Documentation/` | Revenue-stream definitions, margins and cost reconciliation |
 
-The planning model that uses these files is `Excel/Mirdain_Planning_Model_v1_0.xlsx`. Its method is in `Documentation/Model_Methodology.pdf` and its results are in `CFO_Reporting/CFO_Summary.pdf`.
+The planning model that uses these files is `01_02_Mirdain_Planning_Model_v1_0.xlsx`. Its method is in `Documentation/Model_Methodology.pdf` and its results are in `CFO_Reporting/CFO_Summary.pdf`.
 
 ## 3. Company snapshot (FY2025)
 
@@ -40,7 +40,7 @@ The planning model that uses these files is `Excel/Mirdain_Planning_Model_v1_0.x
 - Financial year assumed to end 31 December. FY2022 holds opening balances only.
 - Engineering labour is direct cost (COGS). Project managers are overhead (OPEX).
 - Revenue is recognised (cost-to-cost for projects), while cash follows billing milestones of 30/20/30/15/5%. Retention is 5% of project revenue, released after the 12-month warranty.
-- Full list: `Data_Dictionary.xlsx`, tab *Units_Conventions*.
+- Full list: `4. Data_Dictionary.xlsx`, tab *Units_Conventions*.
 
 ## 5. Sources
 
@@ -48,7 +48,7 @@ All data is fictional. FY2025 reconciles to the company profile and business mod
 
 ## 6. Assumptions
 
-The historical dataset provides anchors (growth, margins, salary and overhead growth, days, CAPEX %, rates), copied into the *Historical_Anchors* tab of the data dictionary next to the FY2026 register value. `Assumptions_Register.xlsx` turns them into forward assumptions for FY2026 to FY2030, each with a basis, source and confidence rating:
+The historical dataset provides anchors (growth, margins, salary and overhead growth, days, CAPEX %, rates), copied into the *Historical_Anchors* tab of the data dictionary next to the FY2026 register value. `3. Assumptions_Register.xlsx` turns them into forward assumptions for FY2026 to FY2030, each with a basis, source and confidence rating:
 
 - Growth by stream, stream margins and cost inflation
 - DSO (52 days falling to 50), DPO (45) and DIO (15) targets, and deposit levels
@@ -80,4 +80,4 @@ The dataset's *Checks* sheet reconciles FY2025 to the company profile and busine
 
 ## 10. Next
 
-The planning model in `Excel/` builds the five-year forecast, three statements and scenarios from these files. Its results are summarised in `CFO_Reporting/CFO_Summary.pdf`.
+The planning model in `01_02_Mirdain_Planning_Model_v1_0.xlsx` builds the five-year forecast, three statements and scenarios from these files. Its results are summarised in `CFO_Reporting/CFO_Summary.pdf`.
